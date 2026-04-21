@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+openspec/
+docs/
+.claude/
+*.feature
+package-lock.json
